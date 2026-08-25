@@ -10,3 +10,4 @@ namespace Worker {
 }
 
 #endif // WORKER_H
+

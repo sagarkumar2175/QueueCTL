@@ -64,3 +64,4 @@ namespace PluginManager {
         throw std::runtime_error("Plugin '" + plugin_name + "' not found or failed to load");
     }
 }
+

@@ -40,3 +40,4 @@ namespace Logger {
         writeLog("WARNING", message);
     }
 }
+

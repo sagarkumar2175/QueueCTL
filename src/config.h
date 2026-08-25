@@ -21,3 +21,4 @@ namespace Config {
 }
 
 #endif // CONFIG_H
+

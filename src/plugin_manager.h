@@ -9,3 +9,4 @@ namespace PluginManager {
 }
 
 #endif // PLUGIN_MANAGER_H
+

@@ -8,3 +8,4 @@ namespace MetricsManager {
 }
 
 #endif // METRICS_H
+

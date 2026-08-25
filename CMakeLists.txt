@@ -36,3 +36,4 @@ if(WIN32 AND MYSQL_DIR)
         $<TARGET_FILE_DIR:queuectl>
     )
 endif()
+
