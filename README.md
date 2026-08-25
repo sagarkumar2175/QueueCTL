@@ -197,25 +197,3 @@ Run plugin directly or enqueue it:
 ```
 
 ---
-
-## Pushing to GitHub
-
-To push this converted C++ codebase to your own GitHub repository:
-
-```bash
-# 1. Initialize Git repository
-git init
-
-# 2. Add files and commit
-git add .
-git commit -m "Initial commit: QueueCTL C++ implementation with MySQL backend"
-
-# 3. Rename branch to main
-git branch -M main
-
-# 4. Add your GitHub remote repository URL
-git remote add origin https://github.com/<your-username>/<your-repo-name>.git
-
-# 5. Push to GitHub
-git push -u origin main
-```
