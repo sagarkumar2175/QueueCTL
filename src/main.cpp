@@ -13,7 +13,7 @@
 #include <algorithm>
 
 static void printUsage() {
-    std::cout << R"(QueueCTL (C++ Edition with MySQL)
+    std::cout << R"(QueueCTL
 Usage: queuectl <command> [options]
 
 Commands:
